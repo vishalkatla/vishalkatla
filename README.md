@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Vishal Katla 👋
 
-<!--
-**vishalkatla/vishalkatla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE student specialising in AI/ML at Parul University, Vadodara. I build practical AI and software projects and I'm currently looking for software / AI-ML internship opportunities.
 
-Here are some ideas to get you started:
+**Skills:** Python · Java · C++ · JavaScript · HTML/CSS · Flask · TensorFlow · Keras · OpenCV · NumPy · Streamlit · DSA · OOP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+- **Diagram-IQ AI** — AI-powered technical diagram explainer (Python, Flask, Google Gemma)
+- **Music Playlist Manager** — playlist manager built with C++ and data structures
+- **SmartHub-Shopping** — shopping website built with HTML and CSS
+
+**Certifications:** AWS Academy Cloud Foundations · AWS Academy Data Engineering · IBM Python Programming · Certiport IT Specialist (JavaScript, HTML & CSS)
+
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/vishal-katla-674a3a345/)
